@@ -5,3 +5,10 @@ connecter. Toutes les autres pages ne sont accessibles qu’une fois connecté �
 - Un lien vers une page de création de compte
 
 @@ Questions @@
+- Inscriptions ouvertes ou fermées (via URL ou code d'invitation ?) ? 
+- Inscription séparée pour les deux types de profils (apprenants et enseignants) ?  
+- Connexion séparée pour les deux types de profils (apprenants et enseignants) ?  
+- Quel mode de récupération du mot de passe ? (mail, téléphone, application mobile... etc)
+- Quelles informations stockées dans le profil ?
+- Autres types de profils ? (admin, maintenance)
+- Condition générale d'utilisation, conformité RGPD
