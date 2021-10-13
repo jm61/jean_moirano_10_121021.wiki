@@ -12,3 +12,5 @@ connecter. Toutes les autres pages ne sont accessibles qu’une fois connecté �
 - Quelles informations stockées dans le profil ?
 - Autres types de profils ? (admin, maintenance)
 - Condition générale d'utilisation, conformité RGPD
+
+@@ Modules à développer @@
