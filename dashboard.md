@@ -1,0 +1,1 @@
+Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, des prochains événements, des messages non-lus... Et lui permet de naviguer vers ces pages.
