@@ -5,7 +5,7 @@ Learn@Home souhaite travailler avec nous sur toute la conception de son site web
 Suite à la réunion de lancement de projet, voici les objectifs assignés:
 
 Création des pages suivantes:
-1. [Connection](connection)
+1. [page de connexion](connection)
 2. page tableau de bord
 3. page interface de chat
 4. page de calendrier
