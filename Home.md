@@ -14,9 +14,11 @@ Création des pages suivantes:
 ## Description technique
 pour la partie front-end le client est d'accord pour réaliser une maquette supporté par le framework Javascript [SvelteKit](https://kit.svelte.dev/) et [TailwindCSS](https://tailwindcss.com/) pour la partie CSS. l'UX/UI sera nativement mobile first, réactive et l'option Typescript peut-être envisagée pour une plus grande robustesse du code.
 
-Le back-end peut être réalisé avec MongoDb en mode cloud (Atlas), la database hébergera les tables utilisateurs avec les profils, les tâches, les évènements, la partie calendrier. Plusieurs technologies bien installées sont disponibles sur le marché, le choix se fera en fonction des compétences du développement.
+Le back-end peut être effectué par une API réalisée en interne. Cette API assurera l'interface pour les tables de la database: utilisateurs avec leur profil, le calendrier, les tâches et évènements. Le choix se fera en fonction des compétences de l'équipe de développement.
 
-Le back-end du Chat sera indépendant comme il convient de nos jours, genre [Sendbird](https://sendbird.com/)
+Le back-end du Chat sera indépendant comme il convient de nos jours, une application genre [Sendbird](https://sendbird.com/) peut être utilisée.
+
+La Database de type MongoDb en mode cloud (Atlas) ou Firebase/Firestore semble un modèle cohérent.
 
 
 
