@@ -12,7 +12,7 @@ Création des pages suivantes:
 5. [page de gestion des tâches](tasks)
 
 ## Description technique
-pour la partie front-end le client est d'accord pour réaliser une maquette supporté par le framework Javascript [SvelteKit](https://kit.svelte.dev/) et [TailwindCSS](https://tailwindcss.com/) pour la partie CSS.
+pour la partie front-end le client est d'accord pour réaliser une maquette supporté par le framework Javascript [SvelteKit](https://kit.svelte.dev/) et [TailwindCSS](https://tailwindcss.com/) pour la partie CSS. l'UX/UI sera nativement mobile first, réactive et l'option Typescript peut-être envisagée pour une plus grande robustesse du code.
 
 
 
