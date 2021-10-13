@@ -1,4 +1,18 @@
 # Wiki projet 10 (Learn@Home) Openclassrooms formation développeur applications front end
 
-Learn@Home est une application qui met en relation des enfants en difficulté scolaire avec des enseignants bénévoles. Learn@Home souhaite travailler avec nous sur toute la conception de son site web. 
-Notre première étape est de bien définir les besoins client, avant de démarrer le développement logiciel pur. Nous avons prévu une nouvelle réunion dans quelques semaines, l’objectif est que je leur présente les éléments suivants : 
+Learn@Home est une application qui met en relation des enfants en difficulté scolaire avec des enseignants bénévoles. L'objectif est de permettre à tout élève, où qu’il soit, d’accéder à un soutien scolaire à distance.
+Learn@Home souhaite travailler avec nous sur toute la conception de son site web. 
+Suite à la réunion de lancement de projet, voici les objectifs assignés:
+
+Création des pages suivantes:
+1. page de connexion
+2. page tableau de bord
+3. page interface de chat
+4. page de calendrier
+5. page de gestion des tâches
+
+
+
+
+
+
