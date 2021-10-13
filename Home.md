@@ -1,4 +1,4 @@
-# Wiki projet 10 (Learn@Home) Openclassrooms formation développeur applications front end
+# Wiki projet 10 (Learn@Home) Openclassrooms formation développeur applications front-end
 
 Learn@Home est une application qui met en relation des enfants en difficulté scolaire avec des enseignants bénévoles. L'objectif est de permettre à tout élève, où qu’il soit, d’accéder à un soutien scolaire à distance.
 Learn@Home souhaite travailler avec nous sur toute la conception de son site web. 
@@ -10,6 +10,9 @@ Création des pages suivantes:
 3. [page interface de chat](chat)
 4. [page de calendrier](calendar)
 5. [page de gestion des tâches](tasks)
+
+## Description technique
+pour la partie front-end le client est d'accord pour réaliser une maquette supporté par le framework Javascript [SvelteKit](https://kit.svelte.dev/) et [TailwindCSS](https://tailwindcss.com/) pour la partie CSS.
 
 
 
