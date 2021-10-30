@@ -1,8 +1,6 @@
-Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, des prochains événements, des messages non-lus... Et lui permet de naviguer vers ces pages.
-
 **Objectif :**
 
-Permettre aux utilisateurs d'avoir un apperçu général des prochaines tâches, des prochains évenements, des messages non-lus... Et lui permet de naviguer vers ces pages.
+Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, des prochains événements, des messages non-lus... Et lui permet de naviguer vers ces pages.
 
 **Composants à développer :**
 
@@ -15,13 +13,13 @@ Permettre aux utilisateurs d'avoir un apperçu général des prochaines tâches,
 
 ### En tant qu'apprenant, je veux lire mes prochaines tâches à réaliser : 
 
-Etant sur la page tableau de bord
+Étant sur la page tableau de bord
 
 Alors mes prochaines tâches apparaissent au centre à gauche de l'écran dans la section "Mes tâches"
 
 ### En tant qu'apprenant, je veux voir toutes mes tâches à réaliser : 
 
-Etant sur la page tableau de bord
+Étant sur la page tableau de bord
 
 Quand je clique sur le bouton "Tâches" dans la sidebar ou sur le bouton "Voir plus" en dessous de la section "Mes tâches"
 
@@ -29,13 +27,13 @@ Alors j'arrive sur la page "Mes tâches" avec toutes mes tâches à réaliser
 
 ### En tant qu'enseignant, je veux lire les tâches que j'ai assignées qui terminent prochainement  : 
 
-Etant sur la page tableau de bord
+Étant sur la page tableau de bord
 
 Alors les prochaines tâches apparaissent au centre à gauche de l'écran dans la section "Mes tâches"
 
 ### En tant qu'enseignant, je veux voir toutes les tâches que j'ai assignées : 
 
-Etant sur la page tableau de bord
+Étant sur la page tableau de bord
 
 Quand je clique sur le bouton "Tâches" dans la sidebar ou sur le bouton "Voir plus" en dessous de la section "Mes tâches"
 
@@ -43,13 +41,13 @@ Alors j'arrive sur la page "Mes tâches" avec toutes mes tâches que j'ai assign
 
 ### En tant qu'utilisateur, je veux lire mes prochains événements : 
 
-Etant sur la page tableau de bord
+Étant sur la page tableau de bord
 
-Alors les prochaines événements apparaissent au centre à droite de l'écran dans la section "Mes évenements"
+Alors les prochaines événements apparaissent au centre à droite de l'écran dans la section "Mes événements"
 
 ### En tant qu'utilisateur, je veux voir tous mes prochains événements : 
 
-Etant sur la page tableau de bord
+Étant sur la page tableau de bord
 
 Quand je clique sur le bouton "Calendrier" dans la sidebar ou sur le bouton "Voir plus" en dessous de la section "Prochains événements"
 
@@ -57,15 +55,15 @@ Alors j'arrive sur la page "Mon calendrier" avec toutes les événements auxquel
 
 ### En tant qu'utilisateur, je veux savoir combien j'ai de message non lus : 
 
-Etant sur la page tableau de bord
+Étant sur la page tableau de bord
 
 Alors le nombre de message non-lus apparais dans le héro avec une notification, ou dans la sidebar sur le coin du bouton "Messages" sous la forme d'une bulle
 
 ### En tant qu'utilisateur, je veux voir tous mes prochains événements : 
 
-Etant sur la page tableau de bord
+Étant sur la page tableau de bord
 
-Quand je clique sur le bouton "Messages" dans la sidebar ou sur la notiification dans le hero
+Quand je clique sur le bouton "Messages" dans la sidebar ou sur la notification dans le hero
 
 Alors j'arrive sur la page "Messagerie" avec toutes mes chats
 
