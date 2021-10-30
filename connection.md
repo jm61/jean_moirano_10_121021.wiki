@@ -78,6 +78,6 @@ Quand je remplis correctement les champs et que je clique sur le bouton de confi
 
 Alors je vois sur mon écrans que mon changement de mot de passe a bien été pris en compte, et je suis de retour sur la page de connection.
 
-## Diagramme cas d'usage
+## [Diagramme cas d'usage] (https://github.com/jm61/jean_moirano_10_121021/blob/main/diagrammes/connection-usage.drawio.png)
 
-![](assets/connection-usage.drawio.png)
+
