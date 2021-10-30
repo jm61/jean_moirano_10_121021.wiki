@@ -20,7 +20,7 @@ Le back-end du Chat sera indépendant comme il convient de nos jours, une applic
 
 La Database de type MongoDb en mode cloud (Atlas) ou Firebase/Firestore semble un modèle cohérent.
 
-## D[iagramme logique de l'application](diagrammes/app.drawio.png)
+## [Diagramme logique de l'application](diagrammes/app.drawio.png)
 
 
 
