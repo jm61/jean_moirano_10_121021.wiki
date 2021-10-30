@@ -22,6 +22,8 @@ La Database de type MongoDb en mode cloud (Atlas) ou Firebase/Firestore semble u
 
 ## [Diagramme logique de l'application](https://github.com/jm61/jean_moirano_10_121021/blob/main/diagrammes/app.drawio.png)
 
+L'application se compose pour l'instant d'une [page de connection](Page-de-connection.md) menant à un [tableau de bord](Page-tableau-de-bord.md). Une sidebar permet ensuite de naviguer entre le tableau de bord, un [calendrier](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord), la [liste des tâches](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord) et le [messagerie instantanée](https://github.com/GoulvenC/GoulvenClech_10_02082021/wiki/Page-tableau-de-bord) (chat). Deux types d'utilisateurs sont possibles, enseignants ou apprenants, les utilisateurs non enregistrés n'ont pas accès à l'application au delà de la page de connection.
+
 
 
 
