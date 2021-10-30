@@ -71,4 +71,4 @@ Alors j'arrive sur la page "Messagerie" avec toutes mes chats
 
 ## Diagramme cas d'usage
 
-![](assets/home-usage.drawio.png)
+[Fonctionnement du tableau de bord](https://github.com/jm61/jean_moirano_10_121021/blob/main/diagrammes/home-usage.drawio.png)
