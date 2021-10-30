@@ -63,5 +63,4 @@ Quand je clique sur l’icône poubelle d'un événement et que je confirme
 Alors je suis de retour sur le calendrier, et l'événement a disparu
 
 ## Diagramme cas d'usage
-
-![](/wiki/assets/calendrier-usage.drawio.png)
+[Fonctionnement du Calendrier](https://github.com/jm61/jean_moirano_10_121021/blob/main/diagrammes/calendrier-usage.drawio.png)
