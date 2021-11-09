@@ -14,7 +14,7 @@ connecter. Toutes les autres pages ne sont accessibles qu’une fois connecté �
 - Autres types de profils ? (admin, maintenance)
 - Condition générale d'utilisation, conformité RGPD
 
-Modules à développer
+**Modules à développer :**
 - Mobile first O/N
 - Éléments de formulaire (input, radio, bouton)
 - Captcha (intégrer celui de Google par exemple)
