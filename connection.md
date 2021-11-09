@@ -4,7 +4,7 @@ connecter. Toutes les autres pages ne sont accessibles qu’une fois connecté �
 - Un système de récupération de mot de passe oublié
 - Un lien vers une page de création de compte
 
-Questions
+** Questions: **
 - Inscriptions ouvertes ou fermées (via URL ou code d'invitation ?) 
 - Inscription séparée pour les deux types de profils (apprenants et enseignants) 
 - Suppression du profil? 
