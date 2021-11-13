@@ -4,7 +4,7 @@ Page de tâches, sur laquelle s’affichent les tâches d'un utilisateur et où 
 
 **Questions au client :**
 
-- Quels informations contiennent les tâches ? (Priorité ? Tags ? Ressources ?)
+- Quelles informations contiennent les tâches ? (Priorité ? Tags ? Ressources ?)
 - Quelles modifications possibles une fois crées ? 
 - Que se passe t'il quand la deadline est dépassée ?
 
