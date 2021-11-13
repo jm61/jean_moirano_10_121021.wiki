@@ -1,6 +1,6 @@
 **Objectif :**
 
-Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, des prochains événements, des messages non-lus... Et lui permet de naviguer vers ces pages.
+Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, des prochains événements, des messages non-lus... Et lui permet de naviguer vers ces pages. Nous utilisons l'hydratation d'objet afin de fluidifier le chargement initial du composant et la donnée provenant de la DB est ensuite chargée.
 
 **Composants à développer :**
 
