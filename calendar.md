@@ -9,7 +9,7 @@ Page de calendrier, sur laquelle s’affichent les différents événements, ren
 
 **Composants à développer :**
 
-- Calendrier + navigation calendrier
+- Calendrier + navigation calendrier (librairie data picker?)
 - Composant événement
 - Modale création événement
 - Sidebar (globale)
