@@ -4,20 +4,20 @@ Permettre aux utilisateurs d'avoir un aperçu général des prochaines tâches, 
 
 **Composants à développer :**
 
-- Hero
+- Entête de page
 - Prochaines tâches à réaliser / corriger
 - Prochains événements
 - Sidebar (globale)
 
 ## User stories
 
-### En tant qu'apprenant, je veux lire mes prochaines tâches à réaliser : 
+### En tant qu'étudiant, je veux lire mes prochaines tâches à réaliser : 
 
 Étant sur la page tableau de bord
 
 Alors mes prochaines tâches apparaissent au centre à gauche de l'écran dans la section "Mes tâches"
 
-### En tant qu'apprenant, je veux voir toutes mes tâches à réaliser : 
+### En tant qu'étudiant, je veux voir toutes mes tâches à réaliser : 
 
 Étant sur la page tableau de bord
 
@@ -45,7 +45,7 @@ Alors j'arrive sur la page "Mes tâches" avec toutes mes tâches que j'ai assign
 
 Alors les prochaines événements apparaissent au centre à droite de l'écran dans la section "Mes événements"
 
-### En tant qu'utilisateur, je veux voir tous mes prochains événements : 
+### En tant qu'étudiant, je veux voir tous mes prochains événements : 
 
 Étant sur la page tableau de bord
 
@@ -53,13 +53,13 @@ Quand je clique sur le bouton "Calendrier" dans la sidebar ou sur le bouton "Voi
 
 Alors j'arrive sur la page "Mon calendrier" avec toutes les événements auxquels je participe
 
-### En tant qu'utilisateur, je veux savoir combien j'ai de message non lus : 
+### En tant qu'étudiant, je veux savoir combien j'ai de message non lus : 
 
 Étant sur la page tableau de bord
 
 Alors le nombre de message non-lus apparais dans le héro avec une notification, ou dans la sidebar sur le coin du bouton "Messages" sous la forme d'une bulle
 
-### En tant qu'utilisateur, je veux voir tous mes prochains événements : 
+### En tant qu'étudiant, je veux voir tous mes prochains événements : 
 
 Étant sur la page tableau de bord
 
