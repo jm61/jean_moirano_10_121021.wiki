@@ -30,7 +30,7 @@ Quand je clique sur le bouton "S'inscrire".
 
 Alors j'arrive sur un second formulaire avec plusieurs champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", "captcha", accepter les CGU...).
 
-### En tant que apprenant, je veux m'inscrire pour accéder au site :
+### En tant qu'étudiant, je veux m'inscrire pour accéder au site :
 
 Etant donné que je suis sur le formulaire d'inscription qui contient plusieus champs ("Identifiant", "Mot de passe", "Confirmer mot de passe", "email", "captcha", accepter les CGU...).
 
@@ -54,29 +54,29 @@ Quand je remplis correctement les deux champs du formulaire ("identifiant" et "m
 
 Alors j'arrive sur la page principale de l'application, en étant connecté.
 
-### En tant qu'utilisateur, je veux accèder au formulaire de récupération de mot de passe :
+### En tant qu'étudiant, je veux accéder au formulaire de récupération de mot de passe :
 
-Etant donné que j'arrive sur la page de connection, je vois un formulaire de connection, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
+Étant donné que j'arrive sur la page de connexion, je vois un formulaire de connexion, deux boutons ("Se connecter" et "S'inscrire") et un lien "Mot de passe oublié ?"
 
 Quand je clique sur le lien "Mot de passe oublié ?"
 
 Alors j'arrive sur un nouveau formulaire avec un champ pour rentrer son email et un bouton.
 
-### En tant qu'utilisateur, je veux récuperer mon mot de passe pour me connecter : 
+### En tant qu'utilisateur, je veux récupérer mon mot de passe pour me connecter : 
 
-Etant donné que je suis sur le formulaire de récupération de mot de passe.
+Étant donné que je suis sur le formulaire de récupération de mot de passe.
 
 Quand je remplis correctement le champ email et que je clique sur le bouton de confirmation.
 
-Alors je vois sur mon écrans que mon inscription a bien été prise en compte, et je recois un mail avec un lien pour modifier mon mot de passe.
+Alors je vois sur mon écrans que mon inscription a bien été prise en compte, et je reçois un mail avec un lien pour modifier mon mot de passe.
 
 ### En tant qu'utilisateur, je clique sur le lien pour modifier mon mot de passe :
 
-Etant donné que j'ai reçu un mail avec un lien pour modifier mon mot de passe, que j'ai cliqué dessus et que je suis maintenant devant un formulaire avec deux champs ("Nouveau mot de passe", "Confirmer le mot de passe") et un bouton.
+Étant donné que j'ai reçu un mail avec un lien pour modifier mon mot de passe, que j'ai cliqué dessus et que je suis maintenant devant un formulaire avec deux champs ("Nouveau mot de passe", "Confirmer le mot de passe") et un bouton.
 
 Quand je remplis correctement les champs et que je clique sur le bouton de confirmation.
 
-Alors je vois sur mon écrans que mon changement de mot de passe a bien été pris en compte, et je suis de retour sur la page de connection.
+Alors je vois sur mon écrans que mon changement de mot de passe a bien été pris en compte, et je suis de retour sur la page de connexion.
 
 ## Diagramme cas d'usage
 [Fonctionnement Connexion](https://github.com/jm61/jean_moirano_10_121021/blob/main/diagrammes/connection-usage.drawio.png)
