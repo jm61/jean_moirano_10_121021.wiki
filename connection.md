@@ -17,7 +17,7 @@ connecter. Toutes les autres pages ne sont accessibles qu’une fois connecté �
 **Modules à développer :**
 - Mobile first O/N
 - Éléments de formulaire (input, radio, bouton)
-- Captcha (intégrer celui de Google par exemple)
+- Captcha (module disponible ou à développer)
 - Modale formulaire
 
 ## User Stories
