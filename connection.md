@@ -5,9 +5,9 @@ connecter. Toutes les autres pages ne sont accessibles qu’une fois connecté �
 - Un lien vers une page de création de compte
 
 **Questions au client :**
-- Inscriptions ouvertes ou fermées (via URL ou code d'invitation ?) 
+- Inscriptions ouvertes ou fermées (n'importe qui peut créer un compte ?) 
 - Inscription séparée pour les deux types de profils (apprenants et enseignants) 
-- Suppression du profil? 
+- Suppression du profil? (par admin ou utilisateur)
 - Connexion séparée pour les deux types de profils (apprenants et enseignants)  
 - Quel mode de récupération du mot de passe ? (mail, téléphone, application mobile... etc)
 - Quelles informations stockées dans le profil
