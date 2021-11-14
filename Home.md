@@ -16,7 +16,7 @@ pour la partie front-end le client est d'accord pour réaliser une maquette supp
 
 Le back-end peut être effectué par une API réalisée en interne. Cette API assurera l'interface pour les tables de la database: utilisateurs avec leur profil, le calendrier, les tâches et évènements. Le choix se fera en fonction des compétences de l'équipe de développement.
 
-Le back-end du Chat sera indépendant comme il convient de nos jours, une application genre [Sendbird](https://sendbird.com/) peut être utilisée.
+Le back-end du Chat sera indépendant comme il convient de nos jours, une application genre [Sendbird](https://sendbird.com/) peut être utilisée. Une application de chat peut être développée en local, il faudra comparer les coûts.
 
 La Database de type MongoDb en mode cloud (Atlas) ou Firebase/Firestore semble un modèle cohérent.
 
