@@ -1,6 +1,6 @@
 **Objectif :**
 
-Page de chat, permettant de communiquer avec les autres utilisateurs, de consulter l'historique des messages, d'ajouter ou de supprimer des contacts.
+Page de chat, permettant de communiquer avec les autres utilisateurs, de consulter l'historique des messages, d'ajouter ou de supprimer des contacts. Il est nécessaire d'avoir une bonne synchronisation avec le client car cette application est primordiale pour la qualité et le suivi entre l'étudiant et le formateur.
 
 **Questions au client :**
 
@@ -21,7 +21,7 @@ Page de chat, permettant de communiquer avec les autres utilisateurs, de consult
 
 ## User stories
 
-### En tant qu'utilisateur, je veux voir la liste de mes contacts : 
+### En tant qu'étudiant, je veux voir la liste de mes contacts : 
 
 Étant sur la page chat
 
