@@ -22,7 +22,7 @@ La Database de type MongoDb en mode cloud (Atlas) ou Firebase/Firestore semble u
 
 ## [Diagramme logique de l'application](https://github.com/jm61/jean_moirano_10_121021/blob/main/diagrammes/app.drawio.png)
 
-L'application se compose pour l'instant d'une [page de connection](connection) menant à un [tableau de bord](dashboard). Une sidebar permet ensuite de naviguer entre le tableau de bord, un [calendrier](calendar), la [liste des tâches](tasks) et la [messagerie instantanée](chat). Deux types d'utilisateurs sont possibles, enseignants ou apprenants, les utilisateurs non enregistrés n'ont pas accès à l'application au delà de la page de connection.
+L'application se compose pour l'instant d'une [page de connection](connection) menant à un [tableau de bord](dashboard). Une sidebar permet ensuite de naviguer entre le tableau de bord, un [calendrier](calendar), la [liste des tâches](tasks) et la [messagerie instantanée](chat). Deux types d'utilisateurs sont possibles, enseignants ou étudiants, les utilisateurs non enregistrés n'ont pas accès à l'application au delà de la page de connection.
 
 
 
